@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>มหาลัย Tung tung Sahur</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="icon" type="image/png" href="/image/elden.jpg">
+
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>แบบฟอร์มรับสมัครนักศึกษาใหม่</h2>
+        
+        <form action="#" method="POST" enctype="multipart/form-data">
+            
+   
+            <fieldset>
+                <legend>ข้อมูลส่วนตัว</legend>
+                
+                <div class="form-group">
+                    <label for="prefix">คำนำหน้านาม *</label>
+                    <select id="prefix" name="prefix" required>
+                        <option value="">-- เลือกคำนำหน้านาม --</option>
+                        <option value="mr">นาย</option>
+                        <option value="ms">นางสาว</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullname">ชื่อ - นามสกุล *</label>
+                        <input type="text" id="fullname" name="fullname"  required>
+                    </div>
+                    <div class="form-group">
+                        <label for="idcard">เลขบัตรประชาชน *</label>
+                        <input type="text" id="idcard" name="idcard"  maxlength="13" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="dob">วันเกิด *</label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="gender">เพศ *</label>
+                        <select id="gender" name="gender" required>
+                            <option value="">-- เลือกเพศ --</option>
+                            <option value="male">ชาย</option>
+                            <option value="female">หญิง</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="weight">น้ำหนัก (กิโลกรัม) *</label>
+                        <input type="number" id="weight" name="weight" step="0.1" min="0"  required>
+                    </div>
+                    <div class="form-group">
+                        <label for="height">ส่วนสูง (เซนติเมตร) *</label>
+                        <input type="number" id="height" name="height" step="0.1" min="0"  required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="photo">แนบรูปถ่ายหน้าตรง 1 นิ้ว *</label>
+                    <input type="file" id="photo" name="photo" accept="image/*" required>
+                </div>
+            </fieldset>
+
+          
+            <fieldset>
+                <legend>ข้อมูลการติดต่อ</legend>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">เบอร์โทรศัพท์ *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="0123456789" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">อีเมล *</label>
+                        <input type="email" id="email" name="email" placeholder="xxxxxx@email.com" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">ที่อยู่ปัจจุบัน *</label>
+                    <textarea id="address" name="address" rows="3" placeholder="บ้านเลขที่, ถนน, ตำบล, อำเภอ, จังหวัด, รหัสไปรษณีย์" required></textarea>
+                </div>
+            </fieldset>
+
+          
+            <fieldset>
+                <legend>สาขาวิชาที่ต้องการสมัคร</legend>
+                
+                <div class="form-group">
+                    <label for="major">เลือกสาขาวิชา *</label>
+                    <select id="major" name="major" required>
+                        <option value="">-- กรุณาเลือกสาขาวิชา --</option>
+                        <option value="IT">IT - เทคโนโลยีสารสนเทศ</option>
+                        <option value="ITI">ITI - เทคโนโลยีสารสนเทศ (ต่อเนื่อง)</option>
+                        <option value="ITT">ITT - เทคโนโลยีสารสนเทศและการสื่อสาร (เทียบโอน)</option>
+                        <option value="INE">INE - วิศวกรรมสารสนเทศและเครือข่าย</option>
+                        <option value="INET">INET - วิศวกรรมสารสนเทศและเครือข่าย (เทียบโอน)</option>
+                    </select>
+                </div>
+            </fieldset>
+
+    
+            <fieldset>
+                <legend>ข้อมูลการศึกษาก่อนหน้า</legend>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="school">จบจากโรงเรียน/สถาบัน *</label>
+                        <input type="text" id="school" name="school" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="gpax">เกรดเฉลี่ยสะสม (GPAX) *</label>
+                        <input type="number" id="gpax" name="gpax" step="0.01" min="0" max="4"  required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn-submit">ยื่นใบสมัคร</button>
+        </form>
+    </div>
+
+</body>
+</html>
